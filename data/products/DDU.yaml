@@ -13,7 +13,6 @@ products:
       mcmId: '315273'
       scgId: SLD-MTG-BXS-DDU-EN
       tcgplayerProductId: '162110'
-      tntId: '1158681'
     contents:
       other:
       - name: 2 Spindown life counters
@@ -29,8 +28,7 @@ products:
   'Duel Decks: Elves vs. Inventors Display':
     category: DECK_BOX
     subtype: DUEL
-    identifiers:
-      tntId: '1158682'
+    identifiers: {}
     contents:
       sealed:
       - count: 6

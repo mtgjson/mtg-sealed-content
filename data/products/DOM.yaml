@@ -42,7 +42,6 @@ products:
       mcmId: '298744'
       scgId: SLD-MTG-BBX-DOM-EN
       tcgplayerProductId: '158423'
-      tntId: '1158687'
     contents:
       sealed:
       - count: 36
@@ -54,7 +53,6 @@ products:
     release_date: '2018-04-27'
     identifiers:
       tcgplayerProductId: '158424'
-      tntId: '1158688'
     contents:
       sealed:
       - count: 6
@@ -73,7 +71,6 @@ products:
       mcmId: '298745'
       scgId: SLD-MTG-PCK-DOM-EN
       tcgplayerProductId: '158425'
-      tntId: '1158686'
     contents:
       pack:
       - code: draft
@@ -91,7 +88,6 @@ products:
       mcmId: '298743'
       scgId: SLD-MTG-BUN-DOM-EN
       tcgplayerProductId: '158426'
-      tntId: '1158697'
     contents:
       deck:
       - name: Dominaria Bundle Land Pack
@@ -136,7 +132,6 @@ products:
       mcmId: '319290'
       scgId: SLD-MTG-INT-DOMPWDECK-EN-CHANDRA
       tcgplayerProductId: '158427'
-      tntId: '1158684'
     contents:
       deck:
       - name: Chandra, Bold Pyromancer
@@ -148,8 +143,7 @@ products:
   Dominaria Planeswalker Deck Display:
     category: DECK_BOX
     subtype: PLANESWALKER
-    identifiers:
-      tntId: '1158689'
+    identifiers: {}
     contents:
       sealed:
       - count: 3
@@ -170,7 +164,6 @@ products:
       mcmId: '319291'
       scgId: SLD-MTG-INT-DOMPWDECK-EN-TEFERI
       tcgplayerProductId: '158428'
-      tntId: '1158685'
     contents:
       deck:
       - name: Teferi, Timebender

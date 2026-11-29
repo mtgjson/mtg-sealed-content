@@ -12,7 +12,6 @@ products:
       mcmId: '290528'
       scgId: SLD-MTG-BBX-AER-EN
       tcgplayerProductId: '125794'
-      tntId: '1096471'
     contents:
       sealed:
       - count: 36
@@ -23,7 +22,6 @@ products:
     subtype: DRAFT
     identifiers:
       tcgplayerProductId: '125795'
-      tntId: '1096470'
     contents:
       sealed:
       - count: 6
@@ -42,7 +40,6 @@ products:
       mcmId: '290529'
       scgId: SLD-MTG-PCK-AER-EN
       tcgplayerProductId: '125793'
-      tntId: '1096472'
     contents:
       pack:
       - code: draft
@@ -59,7 +56,6 @@ products:
       mcmId: '293337'
       scgId: SLD-MTG-BUN-AER-EN
       tcgplayerProductId: '125797'
-      tntId: '1096473'
     contents:
       deck:
       - name: Kaladesh Bundle Land Pack
@@ -102,7 +98,6 @@ products:
       mcmId: '294547'
       scgId: SLD-MTG-INT-AERPWDECK-EN-AJANI
       tcgplayerProductId: '125798'
-      tntId: '1098352'
     contents:
       deck:
       - name: Ajani, Valiant Protector
@@ -114,8 +109,7 @@ products:
   Aether Revolt Planeswalker Deck Display:
     category: DECK_BOX
     subtype: PLANESWALKER
-    identifiers:
-      tntId: '1109862'
+    identifiers: {}
     contents:
       sealed:
       - count: 3
@@ -134,7 +128,6 @@ products:
       mcmId: '294546'
       scgId: SLD-MTG-INT-AERPWDECK-EN-TEZZERET
       tcgplayerProductId: '125799'
-      tntId: '1098351'
     contents:
       deck:
       - name: Tezzeret, Master of Metal

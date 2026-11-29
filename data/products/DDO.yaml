@@ -13,7 +13,6 @@ products:
       mcmId: '272164'
       scgId: SLD-MTG-BXS-DDO-EN
       tcgplayerProductId: '96064'
-      tntId: '1067704'
     contents:
       sealed:
       - count: 1
@@ -25,8 +24,7 @@ products:
   'Duel Decks: Elspeth vs. Kiora Display':
     category: DECK_BOX
     subtype: DUEL
-    identifiers:
-      tntId: '1067705'
+    identifiers: {}
     contents:
       sealed:
       - count: 6

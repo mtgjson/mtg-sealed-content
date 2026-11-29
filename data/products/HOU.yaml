@@ -13,7 +13,6 @@ products:
       mcmId: '292568'
       scgId: SLD-MTG-BBX-HOU-EN
       tcgplayerProductId: '131456'
-      tntId: '1102285'
     contents:
       sealed:
       - count: 36
@@ -25,7 +24,6 @@ products:
     release_date: '2017-07-14'
     identifiers:
       tcgplayerProductId: '131459'
-      tntId: '1102286'
     contents:
       sealed:
       - count: 6
@@ -44,7 +42,6 @@ products:
       mcmId: '292569'
       scgId: SLD-MTG-PCK-HOU-EN
       tcgplayerProductId: '131457'
-      tntId: '1102284'
     contents:
       pack:
       - code: draft
@@ -62,7 +59,6 @@ products:
       mcmId: '292567'
       scgId: SLD-MTG-BUN-HOU-EN
       tcgplayerProductId: '131458'
-      tntId: '1114737'
     contents:
       deck:
       - name: Hour of Devastation Bundle Land Pack
@@ -97,8 +93,7 @@ products:
   Hour of Devastation Planeswalker Deck Display:
     category: DECK_BOX
     subtype: PLANESWALKER
-    identifiers:
-      tntId: '1122076'
+    identifiers: {}
     contents:
       sealed:
       - count: 3
@@ -119,7 +114,6 @@ products:
       mcmId: '298473'
       scgId: SLD-MTG-INT-HOUPWDECK-EN-BOLAS
       tcgplayerProductId: '134894'
-      tntId: '1102283'
     contents:
       deck:
       - name: Nicol Bolas, the Deceiver
@@ -140,7 +134,6 @@ products:
       mcmId: '298556'
       scgId: SLD-MTG-INT-HOUPWDECK-EN-NISSA
       tcgplayerProductId: '134895'
-      tntId: '1102282'
     contents:
       deck:
       - name: Nissa, Genesis Mage
@@ -174,7 +167,6 @@ products:
       cardtraderId: '48562'
       mcmId: '299022'
       tcgplayerProductId: '137435'
-      tntId: '1190937'
     contents:
       other:
       - name: 1 Hour of Devastation Spindown
