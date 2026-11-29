@@ -12,7 +12,6 @@ products:
       mcmId: '240396'
       scgId: SLD-MTG-BXS-DDD-EN
       tcgplayerProductId: '32806'
-      tntId: '286278'
     contents:
       sealed:
       - count: 1
@@ -24,8 +23,7 @@ products:
   'Duel Decks: Garruk vs. Liliana Display':
     category: DECK_BOX
     subtype: DUEL
-    identifiers:
-      tntId: '286280'
+    identifiers: {}
     contents:
       sealed:
       - count: 6

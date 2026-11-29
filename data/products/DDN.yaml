@@ -12,7 +12,6 @@ products:
       mcmId: '268661'
       scgId: SLD-MTG-BXS-DDN-EN
       tcgplayerProductId: '91644'
-      tntId: '1059180'
     contents:
       sealed:
       - count: 1
@@ -42,8 +41,7 @@ products:
   'Duel Decks: Speed vs. Cunning Speed Deck':
     category: DECK
     subtype: DUEL
-    identifiers:
-      tntId: '1060116'
+    identifiers: {}
     contents:
       deck:
       - name: Speed

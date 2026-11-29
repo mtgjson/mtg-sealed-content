@@ -12,7 +12,6 @@ products:
       mcmId: '245274'
       scgId: SLD-MTG-BBX-MBS-EN
       tcgplayerProductId: '39109'
-      tntId: '299371'
     contents:
       sealed:
       - count: 36
@@ -40,7 +39,6 @@ products:
       mcmId: '245273'
       scgId: SLD-MTG-PCK-MBS-EN
       tcgplayerProductId: '39108'
-      tntId: '299372'
     contents:
       pack:
       - code: draft
@@ -48,8 +46,7 @@ products:
   Mirrodin Besieged Event Deck Display:
     category: DECK_BOX
     subtype: EVENT
-    identifiers:
-      tntId: '306948'
+    identifiers: {}
     contents:
       sealed:
       - count: 3
@@ -68,7 +65,6 @@ products:
       mcmId: '245281'
       scgId: SLD-MTG-INT-MBSEVENT-EN-INFECT
       tcgplayerProductId: '141938'
-      tntId: '306950'
     contents:
       deck:
       - name: Infect & Defile
@@ -83,7 +79,6 @@ products:
       mcmId: '245280'
       scgId: SLD-MTG-INT-MBSEVENT-EN-INTO
       tcgplayerProductId: '141937'
-      tntId: '306949'
     contents:
       deck:
       - name: Into the Breach
@@ -143,7 +138,6 @@ products:
       mcmId: '245275'
       scgId: SLD-MTG-BUN-MBS-EN
       tcgplayerProductId: '39120'
-      tntId: '299374'
     contents:
       deck:
       - name: Scars of Mirrodin Fat Pack Land Pack
@@ -170,7 +164,6 @@ products:
       mcmId: '245279'
       scgId: SLD-MTG-INT-MBSINTRO-EN-BATTLE
       tcgplayerProductId: '39116'
-      tntId: '299376'
     contents:
       deck:
       - name: Battle Cries
@@ -189,7 +182,6 @@ products:
       mcmId: '245278'
       scgId: SLD-MTG-INT-MBSINTRO-EN-DOOM
       tcgplayerProductId: '39119'
-      tntId: '299378'
     contents:
       deck:
       - name: Doom Inevitable
@@ -208,7 +200,6 @@ products:
       mcmId: '245277'
       scgId: SLD-MTG-INT-MBSINTRO-EN-MIRROMANCY
       tcgplayerProductId: '39118'
-      tntId: '299377'
     contents:
       deck:
       - name: Mirromancy
@@ -227,7 +218,6 @@ products:
       mcmId: '245276'
       scgId: SLD-MTG-INT-MBSINTRO-EN-PATH
       tcgplayerProductId: '39117'
-      tntId: '299379'
     contents:
       deck:
       - name: Path of Blight
@@ -287,7 +277,6 @@ products:
       mcmId: '245272'
       scgId: SLD-MTG-PCK-MBSFACTION-EN-MIRRAN
       tcgplayerProductId: '72025'
-      tntId: '305942'
     contents:
       pack:
       - code: mirran
@@ -303,7 +292,6 @@ products:
       mcmId: '245271'
       scgId: SLD-MTG-PCK-MBSFACTION-EN-PHYREXIAN
       tcgplayerProductId: '72026'
-      tntId: '305941'
     contents:
       pack:
       - code: phyrexian

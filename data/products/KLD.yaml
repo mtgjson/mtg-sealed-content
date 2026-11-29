@@ -13,7 +13,6 @@ products:
       mcmId: '290526'
       scgId: SLD-MTG-BBX-KLD-EN
       tcgplayerProductId: '121527'
-      tntId: '1096465'
     contents:
       sealed:
       - count: 36
@@ -24,7 +23,6 @@ products:
     subtype: DRAFT
     identifiers:
       tcgplayerProductId: '121528'
-      tntId: '1096464'
     contents:
       sealed:
       - count: 6
@@ -43,7 +41,6 @@ products:
       mcmId: '290527'
       scgId: SLD-MTG-PCK-KLD-EN
       tcgplayerProductId: '121529'
-      tntId: '1096466'
     contents:
       pack:
       - code: draft
@@ -61,7 +58,6 @@ products:
       mcmId: '292537'
       scgId: SLD-MTG-BUN-KLD-EN
       tcgplayerProductId: '122680'
-      tntId: '1096467'
     contents:
       deck:
       - name: Kaladesh Bundle Land Pack
@@ -86,7 +82,6 @@ products:
       mcmId: '292536'
       scgId: SLD-MTG-INT-KLDTOOLKIT-EN
       tcgplayerProductId: '122679'
-      tntId: '1098356'
     contents:
       deck:
       - name: Fixed Content
@@ -154,7 +149,6 @@ products:
       hareruyaId: '28492'
       mcmId: '293173'
       tcgplayerProductId: '125323'
-      tntId: '1102288'
     contents:
       card:
       - foil: true
@@ -214,7 +208,6 @@ products:
       mcmId: '292528'
       scgId: SLD-MTG-INT-KLDPWDECK-EN-CHANDRA
       tcgplayerProductId: '122682'
-      tntId: '1098354'
     contents:
       deck:
       - name: Chandra, Pyrogenius
@@ -226,8 +219,7 @@ products:
   Kaladesh Planeswalker Deck Display:
     category: DECK_BOX
     subtype: PLANESWALKER
-    identifiers:
-      tntId: '1104005'
+    identifiers: {}
     contents:
       sealed:
       - count: 3
@@ -248,7 +240,6 @@ products:
       mcmId: '292527'
       scgId: SLD-MTG-INT-KLDPWDECK-EN-NISSA
       tcgplayerProductId: '122683'
-      tntId: '1098355'
     contents:
       deck:
       - name: Nissa, Nature's Artisan
@@ -264,7 +255,6 @@ products:
       abuId: '1100687'
       scgId: SLD-MTG-INT-KLDPWDECK-EN-SET2
       tcgplayerProductId: '122684'
-      tntId: '1177925'
     contents:
       sealed:
       - count: 1

@@ -12,7 +12,6 @@ products:
       mcmId: '245725'
       scgId: SLD-MTG-BXS-DDG-EN
       tcgplayerProductId: '78342'
-      tntId: '322682'
     contents:
       sealed:
       - count: 1
@@ -24,8 +23,7 @@ products:
   'Duel Decks: Knights vs. Dragons Display':
     category: DECK_BOX
     subtype: DUEL
-    identifiers:
-      tntId: '322681'
+    identifiers: {}
     contents:
       sealed:
       - count: 6

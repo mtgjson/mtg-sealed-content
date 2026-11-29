@@ -27,8 +27,7 @@ def response(status, content):
 
 class StandaloneHttpTests(unittest.TestCase):
     def test_error_pages_do_not_become_empty_catalogs(self):
-        for loader in (load_new_products.load_miniaturemarket, load_new_products.load_tnt,
-                       load_new_products.load_hareruya):
+        for loader in (load_new_products.load_miniaturemarket, load_new_products.load_hareruya):
             with self.subTest(loader=loader.__name__), patch.object(
                 load_new_products.requests, "get", return_value=response(503, b"maintenance")
             ) as get, contextlib.redirect_stdout(io.StringIO()), self.assertRaises(requests.HTTPError):
