@@ -12,7 +12,6 @@ products:
       mcmId: '240333'
       scgId: SLD-MTG-BXS-EVG-EN
       tcgplayerProductId: '32805'
-      tntId: '171165'
     contents:
       sealed:
       - count: 1
@@ -24,8 +23,7 @@ products:
   'Duel Decks: Elves vs. Goblins Display':
     category: DECK_BOX
     subtype: DUEL
-    identifiers:
-      tntId: '171164'
+    identifiers: {}
     contents:
       sealed:
       - count: 6

@@ -13,7 +13,6 @@ products:
       mcmId: '299343'
       scgId: SLD-MTG-BBX-M19-EN
       tcgplayerProductId: '166550'
-      tntId: '1178161'
     contents:
       sealed:
       - count: 36
@@ -25,7 +24,6 @@ products:
     release_date: '2018-07-13'
     identifiers:
       tcgplayerProductId: '166552'
-      tntId: '1178160'
     contents:
       sealed:
       - count: 6
@@ -44,7 +42,6 @@ products:
       mcmId: '299344'
       scgId: SLD-MTG-PCK-M19-EN
       tcgplayerProductId: '166551'
-      tntId: '1178164'
     contents:
       pack:
       - code: draft
@@ -62,7 +59,6 @@ products:
       mcmId: '299342'
       scgId: SLD-MTG-BUN-M19-EN
       tcgplayerProductId: '166562'
-      tntId: '1178162'
     contents:
       deck:
       - name: Core Set 2019 Bundle Land Pack
@@ -97,7 +93,6 @@ products:
       mcmId: '319293'
       scgId: SLD-MTG-INT-M19TOOLKIT-EN
       tcgplayerProductId: '166553'
-      tntId: '1181273'
     contents:
       deck:
       - name: Deck Builder's Toolkit
@@ -182,7 +177,6 @@ products:
       mcmId: '359993'
       scgId: SLD-MTG-INT-M19PWDECK-EN-AJANI
       tcgplayerProductId: '169265'
-      tntId: '1178165'
     contents:
       deck:
       - name: Ajani
@@ -194,8 +188,7 @@ products:
   Core Set 2019 Planeswalker Deck Display:
     category: DECK_BOX
     subtype: PLANESWALKER
-    identifiers:
-      tntId: '1178163'
+    identifiers: {}
     contents:
       sealed:
       - count: 2
@@ -225,7 +218,6 @@ products:
       mcmId: '360016'
       scgId: SLD-MTG-INT-M19PWDECK-EN-LILIANA
       tcgplayerProductId: '169268'
-      tntId: '1178934'
     contents:
       deck:
       - name: Liliana
@@ -245,7 +237,6 @@ products:
       mcmId: '360015'
       scgId: SLD-MTG-INT-M19PWDECK-EN-SARKHAN
       tcgplayerProductId: '169266'
-      tntId: '1178935'
     contents:
       deck:
       - name: Sarkhan
@@ -265,7 +256,6 @@ products:
       mcmId: '319292'
       scgId: SLD-MTG-INT-M19PWDECK-EN-TEZZERET
       tcgplayerProductId: '166560'
-      tntId: '1178166'
     contents:
       deck:
       - name: Tezzeret
@@ -285,7 +275,6 @@ products:
       mcmId: '359978'
       scgId: SLD-MTG-INT-M19PWDECK-EN-VIVIEN
       tcgplayerProductId: '169267'
-      tntId: '1178936'
     contents:
       deck:
       - name: Vivien
@@ -352,7 +341,6 @@ products:
       mcmId: '362757'
       scgId: SLD-MTG-INT-M19SPELLSLINGER-EN
       tcgplayerProductId: '174136'
-      tntId: '1189134'
     contents:
       deck:
       - name: Black-Green Deck

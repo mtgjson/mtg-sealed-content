@@ -12,7 +12,6 @@ products:
       mcmId: '240364'
       scgId: SLD-MTG-BXS-DD2-EN
       tcgplayerProductId: '32804'
-      tntId: '231074'
     contents:
       sealed:
       - count: 1
@@ -32,8 +31,7 @@ products:
   'Duel Decks: Jace vs. Chandra Display':
     category: DECK_BOX
     subtype: DUEL
-    identifiers:
-      tntId: '231075'
+    identifiers: {}
     contents:
       sealed:
       - count: 6
@@ -58,7 +56,6 @@ products:
       cardtraderId: '47374'
       mcmId: '245055'
       tcgplayerProductId: '78341'
-      tntId: '301156'
     contents:
       deck:
       - name: Jace Japanese

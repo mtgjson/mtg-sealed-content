@@ -13,7 +13,6 @@ products:
       mcmId: '299079'
       scgId: SLD-MTG-BBX-RIX-EN
       tcgplayerProductId: '149404'
-      tntId: '1145971'
     contents:
       sealed:
       - count: 36
@@ -25,7 +24,6 @@ products:
     release_date: '2018-01-19'
     identifiers:
       tcgplayerProductId: '149406'
-      tntId: '1145973'
     contents:
       sealed:
       - count: 6
@@ -44,7 +42,6 @@ products:
       mcmId: '299080'
       scgId: SLD-MTG-PCK-RIX-EN
       tcgplayerProductId: '149405'
-      tntId: '1145972'
     contents:
       pack:
       - code: draft
@@ -62,7 +59,6 @@ products:
       mcmId: '299078'
       scgId: SLD-MTG-BUN-RIX-EN
       tcgplayerProductId: '154729'
-      tntId: '1145979'
     contents:
       deck:
       - name: Rivals of Ixalan Bundle Land Pack
@@ -107,7 +103,6 @@ products:
       mcmId: '314997'
       scgId: SLD-MTG-INT-RIXPWDECK-EN-ANGRATH
       tcgplayerProductId: '154414'
-      tntId: '1145976'
     contents:
       deck:
       - name: Angrath, Minotaur Pirate
@@ -119,8 +114,7 @@ products:
   Rivals of Ixalan Planeswalker Deck Display:
     category: DECK_BOX
     subtype: PLANESWALKER
-    identifiers:
-      tntId: '1145978'
+    identifiers: {}
     contents:
       sealed:
       - count: 3
@@ -141,7 +135,6 @@ products:
       mcmId: '314998'
       scgId: SLD-MTG-INT-RIXPWDECK-EN-VRASKA
       tcgplayerProductId: '154415'
-      tntId: '1145975'
     contents:
       deck:
       - name: Vraska, Scheming Gorgon

@@ -13,7 +13,6 @@ products:
       mcmId: '367073'
       scgId: SLD-MTG-BBX-RNA-EN
       tcgplayerProductId: '180734'
-      tntId: '1419451'
     contents:
       sealed:
       - count: 36
@@ -26,7 +25,6 @@ products:
     identifiers:
       scgId: SLD-MTG-BBX-RNACASE-EN
       tcgplayerProductId: '180733'
-      tntId: '1419450'
     contents:
       sealed:
       - count: 6
@@ -45,7 +43,6 @@ products:
       mcmId: '367074'
       scgId: SLD-MTG-PCK-RNA-EN
       tcgplayerProductId: '180735'
-      tntId: '1419452'
     contents:
       pack:
       - code: draft
@@ -63,7 +60,6 @@ products:
       mcmId: '367072'
       scgId: SLD-MTG-BUN-RNA-EN
       tcgplayerProductId: '180736'
-      tntId: '1419453'
     contents:
       deck:
       - name: Ravnica Allegiance Bundle Land Pack
@@ -122,7 +118,6 @@ products:
       mcmId: '367804'
       scgId: SLD-MTG-INT-RNATOOLKIT-EN
       tcgplayerProductId: '180737'
-      tntId: '1458103'
     contents:
       deck:
       - name: Deck Builder's Toolkit
@@ -170,7 +165,6 @@ products:
       mcmId: '368641'
       scgId: SLD-MTG-BXS-MED_RNA-EN
       tcgplayerProductId: '183453'
-      tntId: '1458689'
     contents:
       deck:
       - name: Ravnica Allegiance Mythic Edition
@@ -182,8 +176,7 @@ products:
   Ravnica Allegiance Planeswalker Deck Display:
     category: DECK_BOX
     subtype: PLANESWALKER
-    identifiers:
-      tntId: '1419454'
+    identifiers: {}
     contents:
       sealed:
       - count: 3
@@ -204,7 +197,6 @@ products:
       mcmId: '367805'
       scgId: SLD-MTG-INT-RNAPWDECK-EN-DOMRI
       tcgplayerProductId: '182133'
-      tntId: '1419455'
     contents:
       deck:
       - name: Domri, City Smasher
@@ -225,7 +217,6 @@ products:
       mcmId: '367806'
       scgId: SLD-MTG-INT-RNAPWDECK-EN-DOVIN
       tcgplayerProductId: '182134'
-      tntId: '1419456'
     contents:
       deck:
       - name: Dovin, Architect of Law
@@ -434,7 +425,6 @@ products:
       mcmId: '368517'
       scgId: SLD-MTG-INT-RNATHEME-EN-AZORIUS
       tcgplayerProductId: '183318'
-      tntId: '1457872'
     contents:
       pack:
       - code: theme-azorius
@@ -449,7 +439,6 @@ products:
       mcmId: '368520'
       scgId: SLD-MTG-INT-RNATHEME-EN-GRUUL
       tcgplayerProductId: '183319'
-      tntId: '1457873'
     contents:
       pack:
       - code: theme-gruul
@@ -464,7 +453,6 @@ products:
       mcmId: '368518'
       scgId: SLD-MTG-INT-RNATHEME-EN-ORZHOV
       tcgplayerProductId: '183320'
-      tntId: '1457874'
     contents:
       pack:
       - code: theme-orzhov
@@ -480,7 +468,6 @@ products:
       mcmId: '368519'
       scgId: SLD-MTG-INT-RNATHEME-EN-RAKDOS
       tcgplayerProductId: '183321'
-      tntId: '1457875'
     contents:
       pack:
       - code: theme-rakdos
@@ -520,7 +507,6 @@ products:
       mcmId: '368521'
       scgId: SLD-MTG-INT-RNATHEME-EN-SIMIC
       tcgplayerProductId: '183322'
-      tntId: '1457876'
     contents:
       pack:
       - code: theme-simic
