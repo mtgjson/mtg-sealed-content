@@ -5823,6 +5823,8 @@ products:
     subtype: SECRET_LAIR
     release_date: '2026-12-02'
     identifiers:
+      cardtraderId: '425353'
+      mcmId: '927065'
       tcgplayerProductId: '735054'
     contents:
       deck:
@@ -9172,6 +9174,7 @@ products:
     identifiers:
       cardKingdomId: '332993'
       cardtraderId: '408636'
+      hareruyaId: '201746'
       mcmId: '909735'
       tcgplayerProductId: '715717'
     contents:
@@ -9187,6 +9190,7 @@ products:
     release_date: '2026-09-29'
     identifiers:
       cardKingdomId: '332992'
+      hareruyaId: '201724'
       tcgplayerProductId: '715718'
     contents:
       deck:
@@ -9201,6 +9205,7 @@ products:
     release_date: '2026-09-29'
     identifiers:
       cardtraderId: '408639'
+      hareruyaId: '201743'
       mcmId: '909723'
       tcgplayerProductId: '715701'
     contents:
@@ -9216,6 +9221,7 @@ products:
     subtype: SECRET_LAIR
     release_date: '2026-09-29'
     identifiers:
+      hareruyaId: '201721'
       tcgplayerProductId: '715702'
     contents:
       card:
@@ -9233,6 +9239,7 @@ products:
     identifiers:
       cardKingdomId: '332997'
       cardtraderId: '408638'
+      hareruyaId: '201744'
       mcmId: '909727'
       tcgplayerProductId: '715711'
     contents:
@@ -9249,6 +9256,7 @@ products:
     release_date: '2026-09-29'
     identifiers:
       cardKingdomId: '332996'
+      hareruyaId: '201722'
       tcgplayerProductId: '715712'
     contents:
       card:
@@ -9266,6 +9274,7 @@ products:
     identifiers:
       cardKingdomId: '332999'
       cardtraderId: '408637'
+      hareruyaId: '201745'
       mcmId: '909730'
       tcgplayerProductId: '715714'
     contents:
@@ -9282,6 +9291,7 @@ products:
     release_date: '2026-09-29'
     identifiers:
       cardKingdomId: '332998'
+      hareruyaId: '201723'
       tcgplayerProductId: '715716'
     contents:
       card:
@@ -9299,6 +9309,7 @@ products:
     identifiers:
       cardKingdomId: '333001'
       cardtraderId: '408635'
+      hareruyaId: '201747'
       mcmId: '909736'
       tcgplayerProductId: '715722'
     contents:
@@ -9315,6 +9326,7 @@ products:
     release_date: '2026-09-29'
     identifiers:
       cardKingdomId: '333000'
+      hareruyaId: '201725'
       tcgplayerProductId: '715723'
     contents:
       card:
@@ -10636,6 +10648,7 @@ products:
     release_date: '2026-11-13'
     identifiers:
       mcmId: '921963'
+      tcgplayerProductId: '732874'
     contents:
       card:
       - foil: true
@@ -10649,7 +10662,8 @@ products:
     category: BOX_SET
     subtype: SECRET_LAIR
     release_date: '2026-11-13'
-    identifiers: {}
+    identifiers:
+      tcgplayerProductId: '732875'
     contents:
       card:
       - foil: true
