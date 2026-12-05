@@ -8,11 +8,21 @@ products:
       cardtraderId: '404499'
       mcmId: '917826'
       tcgplayerProductId: '709724'
+    contents:
+      sealed:
+      - count: 24
+        name: Mystery Booster Commander Edition Booster Pack
+        set: mbc
   Mystery Booster Commander Edition Booster Box Case:
     category: BOOSTER_CASE
     subtype: DRAFT_SET
     identifiers:
       tcgplayerProductId: '709726'
+    contents:
+      sealed:
+      - count: 6
+        name: Mystery Booster Commander Edition Booster Box
+        set: mbc
   Mystery Booster Commander Edition Booster Pack:
     category: BOOSTER_PACK
     subtype: DRAFT_SET
@@ -21,3 +31,7 @@ products:
       cardtraderId: '404500'
       mcmId: '917825'
       tcgplayerProductId: '709720'
+    contents:
+      pack:
+      - code: draft
+        set: mbc
