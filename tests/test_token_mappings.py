@@ -336,3 +336,20 @@ class UnmatchedFaceTests(unittest.TestCase):
         ]
         parts = self.parts({"WOE": roles}, "Royal Role / Young Hero Role Token", "16")
         self.assertEqual(set(parts), {"royal", "hero"})
+
+
+class FaceTreatmentTests(unittest.TestCase):
+    def test_treated_face_is_read_however_the_separator_is_spaced(self):
+        tokens = {"M3C": [token("myr", "Phyrexian Myr", "7"), token("servo", "Servo", "33")]}
+        for name in (
+            "Phyrexian Myr (Ripple Foil) // Servo Double-Sided Token",
+            "Phyrexian Myr (Ripple Foil)  // Servo Double-Sided Token",
+        ):
+            mapping = build_tokens_mapping(
+                "M3C", deepcopy(tokens), [product(name, "7 // 33", 1)], TcgplayerTokenParser()
+            )
+            self.assertEqual(
+                mapping["myr"][0]["tokenParts"],
+                [{"uuid": "myr", "faceAttribute": ["Ripple Foil"]}, {"uuid": "servo"}],
+                name,
+            )

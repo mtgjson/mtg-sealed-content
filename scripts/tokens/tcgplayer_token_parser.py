@@ -23,7 +23,7 @@ class TcgplayerTokenParser:
         self.__emblem_regex = re.compile(r"Emblem - (.*)")
         self.__double_sided_token_regex = re.compile(r"^(.*) [Dd]oubled?[- ][Ss]ided")
         self.__treatment_single_side_regex = re.compile(
-            r".*?(?:\((.*)\))? // .*?(?:\((.*)\))? [Dd]oubled?[- ][Ss]ided"
+            r".*?(?:\((.*)\))?\s+//\s+.*?(?:\((.*)\))? [Dd]oubled?[- ][Ss]ided"
         )
         self.__treatment_double_side_regex = re.compile(
             r".*[Dd]oubled?[- ][Ss]ided Token \((.*?)\)"
