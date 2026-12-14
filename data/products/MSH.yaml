@@ -444,6 +444,11 @@ products:
       - count: 3
         name: Marvel Super Heroes Play Booster Pack
         set: msh
+  Marvel Super Heroes Sleeved Play Booster Pack:
+    category: BOOSTER_PACK
+    identifiers:
+      tcgplayerProductId: '703189'
+    subtype: PLAY
   Marvel Super Heroes Welcome Deck Black:
     category: DECK
     subtype: WELCOME
