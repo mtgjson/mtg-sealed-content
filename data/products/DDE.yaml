@@ -12,7 +12,6 @@ products:
       mcmId: '240406'
       scgId: SLD-MTG-BXS-DDE-EN
       tcgplayerProductId: '78335'
-      tntId: '292572'
     contents:
       sealed:
       - count: 1
@@ -24,8 +23,7 @@ products:
   'Duel Decks: Phyrexia vs. the Coalition Display':
     category: DECK_BOX
     subtype: DUEL
-    identifiers:
-      tntId: '292667'
+    identifiers: {}
     contents:
       sealed:
       - count: 6

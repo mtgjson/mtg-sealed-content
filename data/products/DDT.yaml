@@ -13,7 +13,6 @@ products:
       mcmId: '298751'
       scgId: SLD-MTG-BXS-DDT-EN
       tcgplayerProductId: '146998'
-      tntId: '1139822'
     contents:
       sealed:
       - count: 1
@@ -25,8 +24,7 @@ products:
   'Duel Decks: Merfolk vs. Goblins Display':
     category: DECK_BOX
     subtype: DUEL
-    identifiers:
-      tntId: '1139823'
+    identifiers: {}
     contents:
       sealed:
       - count: 6

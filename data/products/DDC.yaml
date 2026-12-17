@@ -12,7 +12,6 @@ products:
       mcmId: '240371'
       scgId: SLD-MTG-BXS-DDC-EN
       tcgplayerProductId: '32807'
-      tntId: '245978'
     contents:
       sealed:
       - count: 1
@@ -32,8 +31,7 @@ products:
   'Duel Decks: Divine vs. Demonic Display':
     category: DECK_BOX
     subtype: DUEL
-    identifiers:
-      tntId: '245977'
+    identifiers: {}
     contents:
       sealed:
       - count: 6
