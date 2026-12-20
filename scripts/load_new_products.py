@@ -119,10 +119,7 @@ def get_tcgplayer(api_version, auth_code):
         "Omega Box",
         "Omega Booster",
         "Omega Collector",
-        "Sleeved Booster",
-        "Sleeved Draft",
-        "Sleeved Play",
-        "Sleeved Set",
+        "Sleeved",
     ]
 
     sld_skip_tags = [
