@@ -25,11 +25,130 @@ products:
     subtype: DEFAULT
     identifiers:
       cardtraderId: '43450'
-      hareruyaId: '159191'
       mcmId: '210056'
     contents:
       pack:
       - code: default
+        set: fbb
+  Foreign Black Border French Booster Box:
+    category: BOOSTER_BOX
+    subtype: DEFAULT
+    language: French
+    identifiers:
+      hareruyaId: '174983'
+    contents:
+      sealed:
+      - count: 36
+        name: Foreign Black Border French Booster Pack
+        set: fbb
+  Foreign Black Border French Booster Pack:
+    category: BOOSTER_PACK
+    subtype: DEFAULT
+    language: French
+    identifiers:
+      hareruyaId: '159191'
+    contents:
+      pack:
+      - code: default
+        set: fbb
+  Foreign Black Border French Starter Deck:
+    category: LIMITED
+    subtype: STARTER
+    language: French
+    identifiers:
+      hareruyaId: '132766'
+    contents:
+      pack:
+      - code: starter
+        set: fbb
+  Foreign Black Border French Starter Deck Display:
+    category: LIMITED_CASE
+    subtype: STARTER
+    language: French
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 10
+        name: Foreign Black Border French Starter Deck
+        set: fbb
+  Foreign Black Border German Booster Box:
+    category: BOOSTER_BOX
+    subtype: DEFAULT
+    language: German
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 36
+        name: Foreign Black Border German Booster Pack
+        set: fbb
+  Foreign Black Border German Booster Pack:
+    category: BOOSTER_PACK
+    subtype: DEFAULT
+    language: German
+    identifiers:
+      hareruyaId: '23913'
+    contents:
+      pack:
+      - code: default
+        set: fbb
+  Foreign Black Border German Starter Deck:
+    category: LIMITED
+    subtype: STARTER
+    language: German
+    identifiers:
+      hareruyaId: '78529'
+    contents:
+      pack:
+      - code: starter
+        set: fbb
+  Foreign Black Border German Starter Deck Display:
+    category: LIMITED_CASE
+    subtype: STARTER
+    language: German
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 10
+        name: Foreign Black Border German Starter Deck
+        set: fbb
+  Foreign Black Border Italian Booster Box:
+    category: BOOSTER_BOX
+    subtype: DEFAULT
+    language: Italian
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 36
+        name: Foreign Black Border Italian Booster Pack
+        set: fbb
+  Foreign Black Border Italian Booster Pack:
+    category: BOOSTER_PACK
+    subtype: DEFAULT
+    language: Italian
+    identifiers: {}
+    contents:
+      pack:
+      - code: default
+        set: fbb
+  Foreign Black Border Italian Starter Deck:
+    category: LIMITED
+    subtype: STARTER
+    language: Italian
+    identifiers:
+      hareruyaId: '23926'
+    contents:
+      pack:
+      - code: starter
+        set: fbb
+  Foreign Black Border Italian Starter Deck Display:
+    category: LIMITED_CASE
+    subtype: STARTER
+    language: Italian
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 10
+        name: Foreign Black Border Italian Starter Deck
         set: fbb
   Foreign Black Border Starter Deck:
     category: LIMITED

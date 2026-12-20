@@ -30,6 +30,170 @@ products:
       pack:
       - code: default
         set: 4bb
+  Fourth Edition Black Bordered Japanese Booster Box:
+    category: BOOSTER_BOX
+    subtype: DEFAULT
+    language: Japanese
+    identifiers:
+      hareruyaId: '78417'
+    contents:
+      sealed:
+      - count: 36
+        name: Fourth Edition Black Bordered Japanese Booster Pack
+        set: 4bb
+  Fourth Edition Black Bordered Japanese Booster Pack:
+    category: BOOSTER_PACK
+    subtype: DEFAULT
+    language: Japanese
+    identifiers:
+      hareruyaId: '23916'
+    contents:
+      pack:
+      - code: default
+        set: 4bb
+  Fourth Edition Black Bordered Japanese Starter Deck:
+    category: LIMITED
+    subtype: STARTER
+    language: Japanese
+    identifiers:
+      hareruyaId: '78418'
+    contents:
+      other:
+      - name: Fourth Edition Starter Deck Rule Book
+      pack:
+      - code: starter
+        set: 4bb
+  Fourth Edition Black Bordered Japanese Starter Deck Display:
+    category: LIMITED_CASE
+    subtype: STARTER
+    language: Japanese
+    identifiers:
+      hareruyaId: '120755'
+    contents:
+      sealed:
+      - count: 10
+        name: Fourth Edition Black Bordered Japanese Starter Deck
+        set: 4bb
+  Fourth Edition Black Bordered Korean Booster Box:
+    category: BOOSTER_BOX
+    subtype: DEFAULT
+    language: Korean
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 36
+        name: Fourth Edition Black Bordered Korean Booster Pack
+        set: 4bb
+  Fourth Edition Black Bordered Korean Booster Pack:
+    category: BOOSTER_PACK
+    subtype: DEFAULT
+    language: Korean
+    identifiers: {}
+    contents:
+      pack:
+      - code: default
+        set: 4bb
+  Fourth Edition Black Bordered Korean Starter Deck:
+    category: LIMITED
+    subtype: STARTER
+    language: Korean
+    identifiers: {}
+    contents:
+      other:
+      - name: Fourth Edition Starter Deck Rule Book
+      pack:
+      - code: starter
+        set: 4bb
+  Fourth Edition Black Bordered Korean Starter Deck Display:
+    category: LIMITED_CASE
+    subtype: STARTER
+    language: Korean
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 10
+        name: Fourth Edition Black Bordered Korean Starter Deck
+        set: 4bb
+  Fourth Edition Black Bordered Portuguese Booster Box:
+    category: BOOSTER_BOX
+    subtype: DEFAULT
+    language: Portuguese (Brazil)
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 36
+        name: Fourth Edition Black Bordered Portuguese Booster Pack
+        set: 4bb
+  Fourth Edition Black Bordered Portuguese Booster Pack:
+    category: BOOSTER_PACK
+    subtype: DEFAULT
+    language: Portuguese (Brazil)
+    identifiers: {}
+    contents:
+      pack:
+      - code: default
+        set: 4bb
+  Fourth Edition Black Bordered Portuguese Starter Deck:
+    category: LIMITED
+    subtype: STARTER
+    language: Portuguese (Brazil)
+    identifiers: {}
+    contents:
+      other:
+      - name: Fourth Edition Starter Deck Rule Book
+      pack:
+      - code: starter
+        set: 4bb
+  Fourth Edition Black Bordered Portuguese Starter Deck Display:
+    category: LIMITED_CASE
+    subtype: STARTER
+    language: Portuguese (Brazil)
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 10
+        name: Fourth Edition Black Bordered Portuguese Starter Deck
+        set: 4bb
+  Fourth Edition Black Bordered Spanish Booster Box:
+    category: BOOSTER_BOX
+    subtype: DEFAULT
+    language: Spanish
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 36
+        name: Fourth Edition Black Bordered Spanish Booster Pack
+        set: 4bb
+  Fourth Edition Black Bordered Spanish Booster Pack:
+    category: BOOSTER_PACK
+    subtype: DEFAULT
+    language: Spanish
+    identifiers: {}
+    contents:
+      pack:
+      - code: default
+        set: 4bb
+  Fourth Edition Black Bordered Spanish Starter Deck:
+    category: LIMITED
+    subtype: STARTER
+    language: Spanish
+    identifiers: {}
+    contents:
+      other:
+      - name: Fourth Edition Starter Deck Rule Book
+      pack:
+      - code: starter
+        set: 4bb
+  Fourth Edition Black Bordered Spanish Starter Deck Display:
+    category: LIMITED_CASE
+    subtype: STARTER
+    language: Spanish
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 10
+        name: Fourth Edition Black Bordered Spanish Starter Deck
+        set: 4bb
   Fourth Edition Black Bordered Starter Deck:
     category: LIMITED
     subtype: STARTER
@@ -51,4 +215,44 @@ products:
       sealed:
       - count: 10
         name: Fourth Edition Black Bordered Starter Deck
+        set: 4bb
+  Fourth Edition Black Bordered Traditional Chinese Booster Box:
+    category: BOOSTER_BOX
+    subtype: DEFAULT
+    language: Chinese Traditional
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 36
+        name: Fourth Edition Black Bordered Traditional Chinese Booster Pack
+        set: 4bb
+  Fourth Edition Black Bordered Traditional Chinese Booster Pack:
+    category: BOOSTER_PACK
+    subtype: DEFAULT
+    language: Chinese Traditional
+    identifiers: {}
+    contents:
+      pack:
+      - code: default
+        set: 4bb
+  Fourth Edition Black Bordered Traditional Chinese Starter Deck:
+    category: LIMITED
+    subtype: STARTER
+    language: Chinese Traditional
+    identifiers: {}
+    contents:
+      other:
+      - name: Fourth Edition Starter Deck Rule Book
+      pack:
+      - code: starter
+        set: 4bb
+  Fourth Edition Black Bordered Traditional Chinese Starter Deck Display:
+    category: LIMITED_CASE
+    subtype: STARTER
+    language: Chinese Traditional
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 10
+        name: Fourth Edition Black Bordered Traditional Chinese Starter Deck
         set: 4bb
