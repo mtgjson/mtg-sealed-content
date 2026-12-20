@@ -26,6 +26,106 @@ products:
     identifiers:
       cardtraderId: '40710'
       mcmId: '210061'
+  Foreign White Border French Booster Box:
+    category: BOOSTER_BOX
+    subtype: DEFAULT
+    language: French
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 36
+        name: Foreign White Border French Booster Pack
+        set: fwb
+  Foreign White Border French Booster Pack:
+    category: BOOSTER_PACK
+    subtype: DEFAULT
+    language: French
+    identifiers:
+      hareruyaId: '21992'
+  Foreign White Border French Starter Deck:
+    category: LIMITED
+    subtype: STARTER
+    language: French
+    identifiers:
+      hareruyaId: '183581'
+  Foreign White Border French Starter Deck Display:
+    category: LIMITED_CASE
+    subtype: STARTER
+    language: French
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 10
+        name: Foreign White Border French Starter Deck
+        set: fwb
+  Foreign White Border German Booster Box:
+    category: BOOSTER_BOX
+    subtype: DEFAULT
+    language: German
+    identifiers:
+      hareruyaId: '138989'
+    contents:
+      sealed:
+      - count: 36
+        name: Foreign White Border German Booster Pack
+        set: fwb
+  Foreign White Border German Booster Pack:
+    category: BOOSTER_PACK
+    subtype: DEFAULT
+    language: German
+    identifiers:
+      hareruyaId: '99915'
+  Foreign White Border German Starter Deck:
+    category: LIMITED
+    subtype: STARTER
+    language: German
+    identifiers:
+      csiId: '269419'
+      hareruyaId: '118747'
+  Foreign White Border German Starter Deck Display:
+    category: LIMITED_CASE
+    subtype: STARTER
+    language: German
+    identifiers: {}
+    contents:
+      sealed:
+      - count: 10
+        name: Foreign White Border German Starter Deck
+        set: fwb
+  Foreign White Border Italian Booster Box:
+    category: BOOSTER_BOX
+    subtype: DEFAULT
+    language: Italian
+    identifiers:
+      hareruyaId: '94522'
+    contents:
+      sealed:
+      - count: 36
+        name: Foreign White Border Italian Booster Pack
+        set: fwb
+  Foreign White Border Italian Booster Pack:
+    category: BOOSTER_PACK
+    subtype: DEFAULT
+    language: Italian
+    identifiers:
+      hareruyaId: '23912'
+  Foreign White Border Italian Starter Deck:
+    category: LIMITED
+    subtype: STARTER
+    language: Italian
+    identifiers:
+      hareruyaId: '23898'
+  Foreign White Border Italian Starter Deck Display:
+    category: LIMITED_CASE
+    subtype: STARTER
+    language: Italian
+    identifiers:
+      hareruyaId: '95502'
+    contents:
+      sealed:
+      - count: 10
+        name: Foreign White Border Italian Starter Deck
+        set: fwb
   Foreign White Border Starter Deck:
     category: LIMITED
     subtype: STARTER
