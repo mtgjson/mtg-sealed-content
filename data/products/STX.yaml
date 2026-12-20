@@ -139,6 +139,29 @@ products:
       pack:
       - code: promo-foil
         set: stx
+  'Strixhaven: School of Mages Japanese Collector Booster Box':
+    category: BOOSTER_BOX
+    subtype: COLLECTOR
+    release_date: '2021-04-23'
+    language: Japanese
+    identifiers:
+      hareruyaId: '94590'
+    contents:
+      sealed:
+      - count: 12
+        name: 'Strixhaven: School of Mages Japanese Collector Booster Pack'
+        set: stx
+  'Strixhaven: School of Mages Japanese Collector Booster Pack':
+    category: BOOSTER_PACK
+    subtype: COLLECTOR
+    release_date: '2021-04-23'
+    language: Japanese
+    identifiers:
+      hareruyaId: '94605'
+    contents:
+      pack:
+      - code: collector
+        set: stx
   'Strixhaven: School of Mages Japanese Draft Booster Box':
     category: BOOSTER_BOX
     subtype: DRAFT
