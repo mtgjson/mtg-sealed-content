@@ -197,6 +197,17 @@ products:
       - count: 6
         name: Murders at Karlov Manor Play Booster Pack
         set: mkm
+  Murders at Karlov Manor Prerelease Pack Case:
+    category: LIMITED_CASE
+    subtype: PRERELEASE
+    release_date: '2024-02-09'
+    identifiers:
+      tcgplayerProductId: '654532'
+    contents:
+      sealed:
+      - count: 15
+        name: Murders at Karlov Manor Prerelease Pack
+        set: mkm
   Murders at Karlov Manor Promo Pack:
     category: BOOSTER_PACK
     subtype: PROMOTIONAL

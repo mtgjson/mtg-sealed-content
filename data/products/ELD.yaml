@@ -183,6 +183,16 @@ products:
       - count: 1
         name: Throne of Eldraine Collector Booster Pack
         set: eld
+  Throne of Eldraine Collector Booster Hanger Pack Case:
+    category: BOOSTER_CASE
+    subtype: COLLECTOR
+    identifiers:
+      tcgplayerProductId: '623645'
+    contents:
+      sealed:
+      - count: 120
+        name: Throne of Eldraine Collector Booster Hanger Pack
+        set: eld
   Throne of Eldraine Collector Booster Pack:
     category: BOOSTER_PACK
     subtype: COLLECTOR
