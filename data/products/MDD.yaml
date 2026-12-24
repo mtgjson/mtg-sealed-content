@@ -27,6 +27,11 @@ products:
     subtype: GIFT_BUNDLE
     identifiers:
       tcgplayerProductId: '723272'
+    contents:
+      sealed:
+      - count: 6
+        name: 'Marvel: Darkhold Destiny Arcanum Bundle'
+        set: mdd
   'Marvel: Darkhold Destiny Booster Box':
     category: BOOSTER_BOX
     subtype: PLAY
@@ -47,6 +52,11 @@ products:
     identifiers:
       scgId: SLD-MTG-BBX-MDDCASE-EN
       tcgplayerProductId: '723264'
+    contents:
+      sealed:
+      - count: 6
+        name: 'Marvel: Darkhold Destiny Booster Box'
+        set: mdd
   'Marvel: Darkhold Destiny Booster Pack':
     category: BOOSTER_PACK
     subtype: PLAY
@@ -79,6 +89,11 @@ products:
     subtype: DEFAULT
     identifiers:
       tcgplayerProductId: '723270'
+    contents:
+      sealed:
+      - count: 6
+        name: 'Marvel: Darkhold Destiny Bundle'
+        set: mdd
   'Marvel: Darkhold Destiny Collector Booster Box':
     category: BOOSTER_BOX
     subtype: COLLECTOR
@@ -98,6 +113,11 @@ products:
     subtype: COLLECTOR
     identifiers:
       tcgplayerProductId: '723267'
+    contents:
+      sealed:
+      - count: 6
+        name: 'Marvel: Darkhold Destiny Collector Booster Box'
+        set: mdd
   'Marvel: Darkhold Destiny Collector Booster Pack':
     category: BOOSTER_PACK
     subtype: COLLECTOR
@@ -133,6 +153,11 @@ products:
     subtype: DRAFT
     identifiers:
       tcgplayerProductId: '723285'
+    contents:
+      sealed:
+      - count: 6
+        name: 'Marvel: Darkhold Destiny Draft Night'
+        set: mdd
   'Marvel: Darkhold Destiny Prerelease Pack':
     category: LIMITED
     subtype: PRERELEASE
@@ -154,6 +179,11 @@ products:
     subtype: PRERELEASE
     identifiers:
       tcgplayerProductId: '723287'
+    contents:
+      sealed:
+      - count: 15
+        name: 'Marvel: Darkhold Destiny Prerelease Pack'
+        set: mdd
   'Marvel: Darkhold Destiny Scene Box Assault on Asgard':
     category: BOX_SET
     subtype: OTHER

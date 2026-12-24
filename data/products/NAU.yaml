@@ -55,6 +55,18 @@ products:
       miniaturemarketId: 01a1e6381619723b9a0ecf469c77d7ad
       scgId: SLD-MTG-BUN-NAU-EN
       tcgplayerProductId: '733559'
+    contents:
+      other:
+      - name: 10 traditional foil basic lands
+      - name: 15 non-foil basic lands (5 full-art)
+      - name: 1 traditional foil promo card
+      - name: Oversized Spindown life counter
+      - name: Card storage box
+      - name: 2 reference cards
+      sealed:
+      - count: 9
+        name: 'Nauctis: The Sunken Realm Booster Pack'
+        set: nau
   'Nauctis: The Sunken Realm Bundle Case':
     category: BUNDLE_CASE
     subtype: DEFAULT
@@ -121,6 +133,16 @@ products:
       mcmId: '923845'
       scgId: SLD-MTG-DFT-NAU-EN
       tcgplayerProductId: '733578'
+    contents:
+      other:
+      - name: 90 basic land cards
+      sealed:
+      - count: 12
+        name: 'Nauctis: The Sunken Realm Booster Pack'
+        set: nau
+      - count: 1
+        name: 'Nauctis: The Sunken Realm Collector Booster Pack'
+        set: nau
   'Nauctis: The Sunken Realm Draft Night Case':
     category: LIMITED_CASE
     subtype: DRAFT
@@ -139,6 +161,14 @@ products:
       cardtraderId: '423285'
       mcmId: '923846'
       tcgplayerProductId: '733557'
+    contents:
+      other:
+      - name: 1 traditional foil rare or mythic rare card
+      - name: Spindown life counter
+      sealed:
+      - count: 6
+        name: 'Nauctis: The Sunken Realm Booster Pack'
+        set: nau
   'Nauctis: The Sunken Realm Prerelease Pack Case':
     category: LIMITED_CASE
     subtype: PRERELEASE
@@ -158,3 +188,15 @@ products:
       mcmId: '923844'
       scgId: SLD-MTG-BUN-NAUSECRET-EN
       tcgplayerProductId: '733602'
+    contents:
+      other:
+      - name: 2 of 10 mythic rare Secret Lair cards
+      - name: 20 traditional foil borderless land cards
+      - name: Exclusive Spindown life counter
+      sealed:
+      - count: 6
+        name: 'Nauctis: The Sunken Realm Booster Pack'
+        set: nau
+      - count: 2
+        name: 'Nauctis: The Sunken Realm Collector Booster Pack'
+        set: nau
