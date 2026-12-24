@@ -6,7 +6,6 @@ products:
     release_date: '2000-10-01'
     identifiers:
       abuId: '1100247'
-      hareruyaId: '28536'
     contents:
       sealed:
       - count: 5
@@ -93,7 +92,8 @@ products:
     category: SUBSET
     subtype: THEME
     release_date: '2000-10-01'
-    identifiers: {}
+    identifiers:
+      hareruyaId: '28536'
     contents:
       sealed:
       - count: 1

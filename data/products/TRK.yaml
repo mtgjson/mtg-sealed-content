@@ -245,9 +245,6 @@ products:
     category: BOX_SET
     subtype: OTHER
     identifiers:
-      cardtraderId: '406821'
-      mcmId: '903175'
-      miniaturemarketId: 019f815d228972a989d8ad7a799a0471
       tcgplayerProductId: '706160'
     contents:
       sealed:
@@ -304,7 +301,18 @@ products:
     subtype: OTHER
     identifiers:
       cardKingdomId: '334202'
+      cardtraderId: '406821'
+      mcmId: '903175'
+      miniaturemarketId: 019f815d228972a989d8ad7a799a0471
       tcgplayerProductId: '738957'
+    contents:
+      sealed:
+      - count: 1
+        name: Star Trek Scene Box Divergent Timelines
+        set: trk
+      - count: 1
+        name: Star Trek Scene Box Enterprise-Q
+        set: trk
   Star Trek Welcome Deck Black:
     category: DECK
     subtype: WELCOME

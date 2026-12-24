@@ -409,8 +409,6 @@ products:
     category: BOX_SET
     subtype: OTHER
     identifiers:
-      cardKingdomId: '327053'
-      miniaturemarketId: 019c06a285627116a4998fb933691b58
       tcgplayerProductId: '675621'
     contents:
       sealed:
@@ -441,6 +439,20 @@ products:
       sealed:
       - count: 3
         name: Marvel Super Heroes Play Booster Pack
+        set: msh
+  Marvel Super Heroes Scene Box Set of 2:
+    category: SUBSET
+    subtype: OTHER
+    identifiers:
+      cardKingdomId: '327053'
+      miniaturemarketId: 019c06a285627116a4998fb933691b58
+    contents:
+      sealed:
+      - count: 1
+        name: Marvel Super Heroes Scene Box Heroes United
+        set: msh
+      - count: 1
+        name: Marvel Super Heroes Scene Box Villains Unleashed
         set: msh
   Marvel Super Heroes Scene Box Villains Unleashed:
     category: BOX_SET
