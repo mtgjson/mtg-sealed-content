@@ -106,7 +106,7 @@ products:
     category: DECK_BOX
     subtype: THEME
     identifiers:
-      abuId: '1101237'
+      abuId: '1476952'
       cardKingdomId: '240227'
       cardtraderId: '47163'
       mcmId: '210219'
@@ -192,6 +192,25 @@ products:
         set: tsp
       other:
       - name: One random Pro Tour Player Card
+  Time Spiral Theme Decks Set of 4:
+    category: SUBSET
+    subtype: THEME
+    identifiers:
+      abuId: '1101237'
+    contents:
+      sealed:
+      - count: 1
+        name: Time Spiral Theme Deck Fun With Fungus
+        set: tsp
+      - count: 1
+        name: Time Spiral Theme Deck Hope's Crusaders
+        set: tsp
+      - count: 1
+        name: Time Spiral Theme Deck Reality Fracture
+        set: tsp
+      - count: 1
+        name: Time Spiral Theme Deck Sliver Evolution
+        set: tsp
   Time Spiral Tournament Pack:
     category: LIMITED
     subtype: TOURNAMENT

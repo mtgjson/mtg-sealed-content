@@ -1,5 +1,23 @@
 code: msh
 products:
+  Marvel Super Heroes Assemble & Play Box:
+    category: BOX_SET
+    subtype: DEFAULT
+    identifiers:
+      tcgplayerProductId: '739088'
+    contents:
+      card:
+      - foil: true
+        name: Hulk, Gamma Goliath
+        number: 2026-25
+        set: pmei
+      other:
+      - name: 30 basic land cards
+      - name: 15 traditional foil basic land cards
+      sealed:
+      - count: 6
+        name: Marvel Super Heroes Play Booster Pack
+        set: msh
   Marvel Super Heroes Beginner Box:
     category: BOX_SET
     subtype: STARTER

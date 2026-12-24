@@ -103,6 +103,22 @@ products:
       deck:
       - name: Wu Kingdom
         set: ptk
+  Portal Three Kingdoms Theme Decks Set of 3:
+    category: SUBSET
+    subtype: THEME
+    identifiers:
+      abuId: '1101032'
+    contents:
+      sealed:
+      - count: 1
+        name: Portal Three Kingdoms Theme Deck Shu Kingdom
+        set: ptk
+      - count: 1
+        name: Portal Three Kingdoms Theme Deck Wei Kingdom
+        set: ptk
+      - count: 1
+        name: Portal Three Kingdoms Theme Deck Wu Kingdom
+        set: ptk
   Portal Three Kingdoms Two Player Starter:
     category: MULTI_DECK
     subtype: TWO_PLAYER_STARTER
