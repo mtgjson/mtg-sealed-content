@@ -120,7 +120,11 @@ Use the [Promo Pack creation and audit skill](.agents/skills/mtg-promo-pack-audi
 
 Data from marketplaces is loaded every day and stored in `data/review.yaml` though `scripts/load_new_products.py`.
 
-This file is then manually processed with `scripts/check_product_fuzzy.py` which maps a product id to each product defined, using fuzz matching, or create a new product entirely on the fly. This script will provide an interactive shell with a list of possible matches, as well as possible extra options in case the product does not end up being listed.
+A queued listing also carries what the store says beyond its name: `sets`, the set files holding what the store files under the same set, and `links`, the ids CardTrader gives for the same product at TCGplayer and Cardmarket.
+
+The daily job then runs `scripts/check_product_fuzzy.py --auto`, which assigns the ids that `scripts/product_matcher.py` can settle: a linked id already on a product, or a name with the same words once each store's wording is evened out. It leaves a listing in the queue when a linked product has another finish or year, when the linked id and the name point to two products, when the name fits a product of another set, when the store lists two products under one name, or when the product already has another id from that store. Such a conflict is printed, and often means the older id is the wrong one. Add `--dry-run` to see the matches without writing them. When a store changes its wording, add the new form to `REWRITES` in `scripts/product_matcher.py`, with a case in `tests/test_product_matcher.py`.
+
+What is left is manually processed with `scripts/check_product_fuzzy.py`, which maps a product id to each product defined, using fuzz matching, or create a new product entirely on the fly. This script will provide an interactive shell with a list of possible matches, as well as possible extra options in case the product does not end up being listed.
 
 Example output:
 

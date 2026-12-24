@@ -58,7 +58,7 @@ def rebuild(mode):
     if mode == "daily":
         run_step("Import decks", "scripts/import_new_decks.py")
         run_step("Load products", "scripts/load_new_products.py", os.environ["TCG_AUTH"])
-        run_step("Associate names", "scripts/check_product_fuzzy.py", "--auto", "--auto-margin", "3")
+        run_step("Associate names", "scripts/check_product_fuzzy.py", "--auto")
     run_step("Rebuild status and deck map", "scripts/contents_validator.py", "--status")
     run_step("Compile products", "scripts/new_products_compiler.py")
     run_step("Map cards", "scripts/card_to_product_compiler.py", "-o", "outputs/card_map.json")
