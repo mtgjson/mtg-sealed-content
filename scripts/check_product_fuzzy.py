@@ -1,16 +1,18 @@
 if __package__:
     from .atomic_write import atomic_write
     from . import sealed_yaml
+    from .product_matcher import ProductMatcher
 else:
     from atomic_write import atomic_write
     import sealed_yaml
+    from product_matcher import ProductMatcher
 
 import argparse
+from collections import Counter
 import re
 import sys
 import yaml
 from pathlib import Path
-from thefuzz import fuzz
 
 # Some terminals wrap pasted text in bracketed-paste markers (ESC[200~ ... ESC[201~);
 # input() does not strip them, so remove them to keep pasted product names usable.
@@ -19,10 +21,6 @@ BRACKETED_PASTE_RE = re.compile(r"\x1b\[20[01]~")
 
 def read_input(prompt=""):
     return BRACKETED_PASTE_RE.sub("", input(prompt))
-
-def names_a_finish(product_name):
-    return re.search(r"(?<!\bnon )(?<!\bnon-)\b(foil|etched)\b", product_name, re.I) is not None
-
 
 def infer_product_definition(product_name):
     category = "UNKNOWN"
@@ -131,23 +129,8 @@ def main(argv=None):
     parser.add_argument(
         "--auto",
         action="store_true",
-        help="Non-interactively apply only high-confidence, unambiguous matches, "
+        help="Non-interactively apply only matches that a linked id or the name settles, "
              "leaving everything else in review.yaml for a manual pass.",
-    )
-    parser.add_argument(
-        "--auto-score",
-        type=int,
-        default=96,
-        metavar="N",
-        help="Minimum fuzzy score (0-100) required to auto-match (default: 96).",
-    )
-    parser.add_argument(
-        "--auto-margin",
-        type=int,
-        default=8,
-        metavar="N",
-        help="Minimum gap between the best and second-best score required to "
-             "auto-match, to avoid false friends (default: 8).",
     )
     parser.add_argument(
         "--dry-run",
@@ -178,7 +161,7 @@ def main(argv=None):
                 yaml.dump(review_data, review_file, allow_unicode=True)
 
 
-    def apply_identifier(handled, target_name, target_stem):
+    def apply_identifier(handled, target_name, target_stem, dry_run=False):
         """Write the review entry's identifier into the chosen known product.
         Returns (True, None) on success, or (False, existing) without writing when
         a different value is already set for one of the identifier keys (a conflict
@@ -188,64 +171,67 @@ def main(argv=None):
         for key, value in handled[1].items():
             if key in identifiers and identifiers[key] != value:
                 return False, identifiers[key]
-        identifiers.update(handled[1])
-        sealed_yaml.save_set(target_stem, import_products)
+        if not dry_run:
+            identifiers.update(handled[1])
+            sealed_yaml.save_set(target_stem, import_products)
         return True, None
 
 
     def run_auto():
-        """Auto-apply only high-confidence, unambiguous matches; anything below
-        the score/margin thresholds is left in review.yaml for the manual pass."""
-        matched = conflicts = ambiguous = 0
-        for handled in list(review_products):
-            # Drop [set code] tags and booster pack counts like "(36Packs)" for
-            # matching (mtgjson names lack them), but keep years, player names and
-            # "(N Starter Pack)" counts -- the count is the only thing telling a
-            # single starter/tournament pack apart from its display box.
-            query = re.sub(r"\[[^\]]*\]|\(\s*\d+\s*Packs?\s*\)", " ", handled[0], flags=re.I)
-            query = re.sub(r"\s+", " ", query).strip()
-
-            best_score = second_score = -1
-            best = None
-            for candidate in known_products:
-                score = fuzz.token_sort_ratio(query, candidate[0])
-                if score > best_score:
-                    second_score = best_score
-                    best_score, best = score, candidate
-                elif score > second_score:
-                    second_score = score
-
-            margin = best_score - second_score
-            if best is None or best_score < args.auto_score or margin < args.auto_margin:
-                ambiguous += 1
+        """Auto-apply only matches that product_matcher settles; anything else is
+        left in review.yaml for the manual pass."""
+        pending = []
+        for handled in review_products:
+            # A store's second listing of the same name differs in a way the name
+            # does not say (a finish, usually), so neither can be told apart.
+            names = review_names[handled[3]]
+            base = re.sub(r" \d+$", "", handled[0])
+            if f"{handled[0]} 1" in names or (base != handled[0] and base in names):
                 continue
-            # A long name's finish word alone can't lower the score below the
-            # threshold, so without this a product whose own finish is not defined
-            # yet would land on its sibling.
-            if names_a_finish(query) != names_a_finish(best[0]):
-                ambiguous += 1
-                continue
+            pending.append(handled)
 
-            # Edition code of the matched product (its data/products/<CODE>.yaml file)
-            code = best[1]
+        # Every match is settled before any is written: a listing found late, through
+        # an id assigned here, can still claim a product another one has.
+        refused = {}
+        while True:
+            found, assigned, grew = {}, {}, True
+            while grew:
+                grew = False
+                for index, handled in enumerate(pending):
+                    if index in found or index in refused:
+                        continue
+                    match = matcher.match(handled[0], handled[4], handled[5], assigned)
+                    if match is None:
+                        continue
+                    found[index] = match
+                    grew = True
+                    if apply_identifier(handled, match.name, match.stem, dry_run=True)[0]:
+                        assigned.update({(key, str(value)): match[:2] for key, value in handled[1].items()})
+            # Two listings of one store cannot both be the product
+            claims = Counter((pending[index][3], match[:2]) for index, match in [*refused.items(), *found.items()])
+            clashing = {index: match for index, match in found.items() if claims[pending[index][3], match[:2]] > 1}
+            if not clashing:
+                break
+            refused.update(clashing)
+
+        matched = conflicts = 0
+        for index, match in sorted(found.items()):
+            handled = pending[index]
             identifier = "/".join(str(v) for v in handled[1].values())
-
-            if args.dry_run:
-                print(f"[{best_score}/{margin}] {handled[0]!r} ({identifier}) -> {best[0]!r} [{code}]")
-                matched += 1
-                continue
-
-            ok, _ = apply_identifier(handled, best[0], best[1])
-            if ok:
-                remove_from_review(handled)
-                matched += 1
-                print(f"matched [{best_score}/{margin}] {handled[0]!r} ({identifier}) -> {best[0]!r} [{code}]")
-            else:
+            line = f"[{match.reason}] {handled[0]!r} ({identifier}) -> {match.name!r} [{match.stem}]"
+            ok, existing = apply_identifier(handled, match.name, match.stem, args.dry_run)
+            if not ok:
                 conflicts += 1
+                print(f"conflict {line}, which has {existing}")
+                continue
+            matched += 1
+            print(line if args.dry_run else f"matched {line}")
+            if not args.dry_run:
+                remove_from_review(handled)
 
         print(
             f"\nAuto-match: {matched} matched, {conflicts} conflicts, "
-            f"{ambiguous + conflicts} left for review"
+            f"{len(review_products) - matched} left for review"
             + (" (dry run, nothing written)" if args.dry_run else "")
         )
 
@@ -256,15 +242,15 @@ def main(argv=None):
             if any(p in name.lower() for p in skip_patterns):
                 skipped_count += 1
                 continue
-            review_products.append((name, contents["identifiers"], contents.get("release_date", False), provider_name))
+            review_products.append((name, contents["identifiers"], contents.get("release_date", False), provider_name,
+                                    contents.get("sets") or (), contents.get("links")))
 
     if skip_patterns:
         print(f"Skipping {skipped_count} review entries matching: {args.skip}")
 
-    known_products = []
-    for stem, known_data in sealed_yaml.iter_sets():
-        for product_name in known_data["products"].keys():
-            known_products.append((product_name, stem))
+    review_names = {name: set(provider) for name, provider in review_data.items()}
+    matcher = ProductMatcher(sealed_yaml.iter_sets())
+    known_products = list(matcher.products)
 
     if args.auto:
         run_auto()
@@ -279,7 +265,7 @@ def main(argv=None):
         index += 1
 
         print(f"Finding similar products for {product[0]} {product[1]}")
-        known_products.sort(key=lambda x: fuzz.token_sort_ratio(x[0], product[0]), reverse=True)
+        known_products = matcher.rank(product[0], product[4])
         for i in range(5):
             name, code = known_products[i + offset]
             print(f"  {i} - [{code}] {name}")
@@ -408,7 +394,7 @@ def main(argv=None):
             sealed_yaml.save_set(set_code, content)
 
             remove_from_review(product)
-            known_products.append((product_name, set_code))
+            matcher.add_product(product_name, set_code, product[1])
             print("Product added, don't forget to review and update default fields")
 
         else:

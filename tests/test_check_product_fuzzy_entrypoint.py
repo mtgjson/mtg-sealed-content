@@ -63,14 +63,72 @@ with patch('requests.sessions.Session.request', side_effect=AssertionError('netw
 
 
 
-    def test_non_foil_does_not_name_a_finish(self):
-        from scripts.check_product_fuzzy import names_a_finish
-        for name in ('Secret Lair Drop X', 'Secret Lair Drop X Non Foil', 'Secret Lair Drop X Non-Foil'):
-            self.assertFalse(names_a_finish(name), name)
-        for name in ('Secret Lair Drop X Foil', 'Secret Lair Drop X Rainbow Foil', 'Secret Lair Drop X Etched',
-                     'Secret Lair Drop Artist Series Seb McKinnon Foil'):
-            self.assertTrue(names_a_finish(name), name)
+    def run_auto(self, products, queue, *flags):
+        """Returns the products' identifiers and what is left of the queue."""
+        with tempfile.TemporaryDirectory() as directory:
+            base = Path(directory)
+            (base / 'data/products').mkdir(parents=True)
+            path = base / 'data/products/TST.yaml'
+            path.write_text(yaml.safe_dump({'code': 'tst', 'products': {
+                name: {'category': 'BOX_SET', 'subtype': 'SECRET_LAIR', 'identifiers': identifiers}
+                for name, identifiers in products.items()
+            }}))
+            review = base / 'data/review.yaml'
+            review.write_text(yaml.safe_dump(queue))
+            result = self.run_python([str(ROOT / 'scripts/check_product_fuzzy.py'), '--auto', *flags], directory)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.output = result.stdout
+            known = yaml.safe_load(path.read_text())['products']
+            return ({name: product['identifiers'] for name, product in known.items()},
+                    yaml.safe_load(review.read_text()))
 
+    def test_auto_leaves_two_listings_of_one_name(self):
+        queue = {'vendor': {'Drop A': {'identifiers': {'vendorId': '1'}},
+                            'Drop A 1': {'identifiers': {'vendorId': '2'}}}}
+        products = {'Drop A': {}, 'Drop B': {}}
+        self.assertEqual(self.run_auto(products, queue), (products, queue))
+
+    def test_auto_leaves_two_listings_claiming_one_product(self):
+        queue = {'vendor': {'Drop A Booster Box': {'identifiers': {'vendorId': '1'}},
+                            'Drop A Booster Display': {'identifiers': {'vendorId': '2'}}}}
+        products = {'Drop A Booster Box': {}}
+        self.assertEqual(self.run_auto(products, queue), (products, queue))
+
+    def test_auto_never_replaces_an_id(self):
+        queue = {'vendor': {'Drop A': {'identifiers': {'vendorId': '2'}}}}
+        products = {'Drop A': {'vendorId': '1'}}
+        self.assertEqual(self.run_auto(products, queue), (products, queue))
+
+    def test_auto_match_settles_the_listing_linked_to_it(self):
+        queue = {'cardMarket': {'Anderer Name': {'identifiers': {'mcmId': '1'}, 'links': {'cardtraderId': '2'}}},
+                 'cardTrader': {'Drop A': {'identifiers': {'cardtraderId': '2'}}}}
+        known, left = self.run_auto({'Drop A': {}}, queue)
+        self.assertEqual(known, {'Drop A': {'cardtraderId': '2', 'mcmId': '1'}})
+        self.assertEqual(left, {'cardMarket': {}, 'cardTrader': {}})
+
+    def test_auto_leaves_a_claim_that_only_a_new_id_reveals(self):
+        # The second Cardmarket listing names the product through the CardTrader id
+        queue = {'cardMarket': {'Drop A': {'identifiers': {'mcmId': '1'}},
+                                'Anderer Name': {'identifiers': {'mcmId': '2'}, 'links': {'cardtraderId': '3'}}},
+                 'cardTrader': {'Drop A': {'identifiers': {'cardtraderId': '3'}}}}
+        known, left = self.run_auto({'Drop A': {}}, queue)
+        self.assertEqual(known, {'Drop A': {'cardtraderId': '3'}})
+        self.assertEqual(left, {'cardMarket': queue['cardMarket'], 'cardTrader': {}})
+
+    def test_dry_run_prints_the_same_matches_and_writes_nothing(self):
+        products = {'Drop A': {}, 'Drop B': {'mcmId': '9'}}
+        queue = {'cardMarket': {'Anderer Name': {'identifiers': {'mcmId': '1'}, 'links': {'cardtraderId': '2'}},
+                                'Drop B': {'identifiers': {'mcmId': '8'}}},
+                 'cardTrader': {'Drop A': {'identifiers': {'cardtraderId': '2'}}}}
+        self.assertEqual(self.run_auto(products, queue, '--dry-run'), (products, queue))
+        dry = self.output.replace(' (dry run, nothing written)', '')
+        self.run_auto(products, queue)
+        self.assertEqual(dry, self.output.replace('matched [', '['))
+        self.assertIn('2 matched, 1 conflicts, 1 left', dry)
+
+    def test_auto_reads_an_entry_with_empty_sets_and_links(self):
+        queue = {'vendor': {'Drop A': {'identifiers': {'vendorId': '1'}, 'sets': None, 'links': None}}}
+        self.assertEqual(self.run_auto({'Drop A': {}}, queue), ({'Drop A': {'vendorId': '1'}}, {'vendor': {}}))
 
     def test_auto_keeps_a_foil_id_off_its_undefined_sibling(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -85,7 +143,7 @@ with patch('requests.sessions.Session.request', side_effect=AssertionError('netw
             queue = {'vendor': {f'{name} Foil': {'identifiers': {'vendorId': '123'}}}}
             review.write_text(yaml.safe_dump(queue))
             result = self.run_python(
-                [str(ROOT / 'scripts/check_product_fuzzy.py'), '--auto', '--auto-margin', '3'], directory)
+                [str(ROOT / 'scripts/check_product_fuzzy.py'), '--auto'], directory)
             self.assertEqual(result.returncode, 0, result.stderr)
             self.assertEqual(yaml.safe_load(path.read_text())['products'][name]['identifiers'], {})
             self.assertEqual(yaml.safe_load(review.read_text()), queue)
