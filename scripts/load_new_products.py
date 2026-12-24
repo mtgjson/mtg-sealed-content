@@ -9,6 +9,7 @@ import json
 import re
 import sys
 import unicodedata
+from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
 
@@ -33,6 +34,7 @@ def get_cardKingdom():
     output_data = [x for x in output_data if not re.search(r"\(Non[- ]English\b", x['name'])]
     for product in output_data:
         product['name'] = normalize_cardkingdom_name(product['name'])
+        product['group'] = product.get('edition')
     return output_data
 
 
@@ -199,6 +201,7 @@ def get_tcgplayer(api_version, auth_code):
                     {
                         "name": normalize_tcgplayer_name(product_name),
                         "id": product["productId"],
+                        "group": group_id[0],
                         "releaseDate": product["presaleInfo"].get("releasedOn"),
                     }
                 ]
@@ -331,6 +334,7 @@ def get_cardmarket():
             {
                 "name": product_name,
                 "id": product["idProduct"],
+                "group": product.get("idExpansion"),
                 "releaseDate": product["dateAdded"],
             }
         ])
@@ -347,6 +351,18 @@ def ctdownload(url, params, token):
     r = requests.get(url, params=params, headers=header, timeout=(10, 60))
     r.raise_for_status()
     return r.content
+
+
+def cardtrader_links(blueprint):
+    """The ids CardTrader gives for the same product at other stores. Several
+    Cardmarket ids on one blueprint name no single product, so none is kept."""
+    links = {}
+    if blueprint.get("tcg_player_id"):
+        links["tcgplayerProductId"] = str(blueprint["tcg_player_id"])
+    cardmarket_ids = blueprint.get("card_market_ids") or []
+    if len(cardmarket_ids) == 1:
+        links["mcmId"] = str(cardmarket_ids[0])
+    return links
 
 
 def load_cardtrader(secret):
@@ -409,6 +425,8 @@ def load_cardtrader(secret):
                 {
                     "name": product_name,
                     "id": blueprint["id"],
+                    "group": exp["id"],
+                    "links": cardtrader_links(blueprint),
                 }
             ])
 
@@ -785,6 +803,7 @@ def load_abugames(_):
                 {
                     "name": name,
                     "id": product_id,
+                    "group": product.get("simple_title"),
                 }
             ])
 
@@ -853,6 +872,23 @@ def add_hareruya_booster_type(name, japanese_name):
     return name.replace("Booster", f"{booster_type} Booster", 1)
 
 
+def hareruya_set_code(japanese_title):
+    """The set code that ends a Japanese title, the one right on listings whose
+    English title was copied from another product."""
+    code = re.search(r"\[(\w+)\]\s*$", unicodedata.normalize("NFKC", japanese_title))
+    return code[1].upper() if code else None
+
+
+def hareruya_title(product):
+    """The English title, unless the Japanese one is in Latin letters. The
+    English field is often copied from another product and never corrected."""
+    name = product.get("product_name_en", "").strip()
+    japanese_title = product.get("product_name", "").strip()
+    if name and japanese_title and not re.search("[ぁ-んァ-ヶ一-鿿]", japanese_title):
+        return japanese_title
+    return name
+
+
 def load_hareruya(_):
     products = []
 
@@ -912,7 +948,7 @@ def load_hareruya(_):
             break
 
         for product in docs:
-            name = product.get("product_name_en", "").strip()
+            name = hareruya_title(product)
             if not name:
                 continue
 
@@ -961,6 +997,7 @@ def load_hareruya(_):
             products.append({
                 "name": name,
                 "id": product["product"],
+                "group": hareruya_set_code(japanese_name),
                 "japanese_lang": "日本語版" in japanese_name and not has_english,
                 "japanese_region": "【JP】" in japanese_name and not has_english,
             })
@@ -973,7 +1010,7 @@ def load_hareruya(_):
         if not (p["japanese_lang"] or p["japanese_region"])
     }
     sealed_data = [
-        {"name": p["name"], "id": p["id"]}
+        {"name": p["name"], "id": p["id"], "group": p["group"]}
         for p in products
         if not (p["japanese_lang"]
                 or (p["japanese_region"] and p["name"] in known_english))
@@ -1040,6 +1077,10 @@ def main(secret):
         ignore = yaml.safe_load(ignore_file)
 
     ids = dict()
+    # The set file each known id is in, and the queue entries by id
+    known_stems = {key: defaultdict(set) for key in providers_dict}
+    queued = {}
+    cardtrader_ids = defaultdict(set)
     review_path = Path("data/review.yaml")
     if review_path.exists():
         with review_path.open() as review_file:
@@ -1064,13 +1105,14 @@ def main(secret):
         for key, provider in providers_dict.items():
             if provider.get("disabled"):
                 continue
-            ids[key].update(
-                {
-                    str(p["identifiers"][provider["identifier"]])
-                    for p in loaded_data["products"].values()
-                    if "identifiers" in p and p["identifiers"].get(provider["identifier"])
-                }
-            )
+            found = {
+                str(p["identifiers"][provider["identifier"]])
+                for p in loaded_data["products"].values()
+                if "identifiers" in p and p["identifiers"].get(provider["identifier"])
+            }
+            ids[key].update(found)
+            for identifier in found:
+                known_stems[key][identifier].add(stem)
 
     # Update all the ids
     for key, provider in providers_dict.items():
@@ -1083,6 +1125,14 @@ def main(secret):
             print(repr(e))
             # Keep the previous queue when this provider is unavailable.
             continue
+
+        # The set files holding what the store files under each of its sets
+        group_stems = defaultdict(set)
+        for product in products:
+            if product.get("group") is not None:
+                group_stems[product["group"]].update(known_stems[key].get(str(product["id"]), ()))
+            for link in (product.get("links") or {}).items():
+                cardtrader_ids[link].add(str(product["id"]))
 
         # Refresh only providers that were actually loaded successfully.
         reviews[key] = {}
@@ -1101,6 +1151,12 @@ def main(secret):
                 "subtype": "UNKNOWN"
             }
             ids[key].add(str(product["id"]))
+            queued[provider["identifier"], str(product["id"])] = reviews[key][prod_name]
+            stems = group_stems.get(product.get("group"))
+            if stems:
+                reviews[key][prod_name]["sets"] = sorted(stems)
+            if product.get("links"):
+                reviews[key][prod_name]["links"] = dict(product["links"])
             if product.get("releaseDate") is not None:
                 try:
                     date_obj = datetime.strptime(product["releaseDate"], "%Y-%m-%dT%H:%M:%S")
@@ -1108,6 +1164,12 @@ def main(secret):
                     date_obj = datetime.strptime(product["releaseDate"], "%Y-%m-%d %H:%M:%S")
                     pass
                 reviews[key][prod_name]["release_date"] = date_obj.strftime("%Y-%m-%d")
+
+    # CardTrader's links read backwards: a queued TCGplayer or Cardmarket listing
+    # is the product of the one CardTrader listing that names it
+    for link, identifiers in cardtrader_ids.items():
+        if link in queued and len(identifiers) == 1:
+            queued[link].setdefault("links", {})["cardtraderId"] = next(iter(identifiers))
 
     # Dump new products into the review section
     with atomic_write('data/review.yaml') as yfile:
