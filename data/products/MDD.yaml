@@ -171,6 +171,20 @@ products:
       - count: 3
         name: 'Marvel: Darkhold Destiny Booster Pack'
         set: mdd
+  'Marvel: Darkhold Destiny Scene Box Case':
+    category: BOX_SET
+    subtype: OTHER
+    release_date: '2027-04-09'
+    identifiers:
+      tcgplayerProductId: '723282'
+    contents:
+      sealed:
+      - count: 2
+        name: 'Marvel: Darkhold Destiny Scene Box Assault on Asgard'
+        set: mdd
+      - count: 2
+        name: 'Marvel: Darkhold Destiny Scene Box Skirmish at the Sanctum'
+        set: mdd
   'Marvel: Darkhold Destiny Scene Box Set of 2':
     category: BOX_SET
     subtype: OTHER
@@ -178,7 +192,6 @@ products:
     identifiers:
       cardtraderId: '417385'
       mcmId: '916735'
-      tcgplayerProductId: '723282'
     contents:
       sealed:
       - count: 1
