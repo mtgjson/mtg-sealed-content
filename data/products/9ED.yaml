@@ -21,8 +21,9 @@ products:
       scgId: SLD-MTG-BBX-9ED-EN
       tcgplayerProductId: '27260'
     contents:
-      other:
-      - name: One random Ninth Edition oversized box topper (excluding Force of Nature)
+      pack:
+      - code: box-topper
+        set: 9ed
       sealed:
       - count: 36
         name: Ninth Edition Booster Pack
@@ -121,13 +122,16 @@ products:
       scgId: SLD-MTG-BUN-9ED-EN
       tcgplayerProductId: '78301'
     contents:
+      card:
+      - name: Force of Nature
+        number: '242'
+        set: o9ed
       deck:
       - name: Ninth Edition Fat Pack Land Pack
         set: 9ed
       other:
       - name: Ninth Edition Special Life Counter
       - name: Two Card Boxes
-      - name: Oversized Force of Nature card
       sealed:
       - count: 6
         name: Ninth Edition Booster Pack
