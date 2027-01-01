@@ -212,9 +212,7 @@
                     "faceAttribute": [
                         "0039) (Surge Foil"
                     ],
-                    "faceId": "39",
-                    "faceName": "Treasure",
-                    "tokenType": "Token"
+                    "uuid": "e55d547e-7685-5ede-8b7d-48fa2139ed8e"
                 },
                 {
                     "faceAttribute": [
@@ -518,9 +516,7 @@
                     "faceAttribute": [
                         "0037) (Surge Foil"
                     ],
-                    "faceId": "37",
-                    "faceName": "Borg",
-                    "tokenType": "Token"
+                    "uuid": "b1b5792e-87cf-5fe7-8abe-0170aa256ff0"
                 }
             ]
         },
@@ -542,9 +538,7 @@
                     "faceAttribute": [
                         "0036) (Surge Foil"
                     ],
-                    "faceId": "36",
-                    "faceName": "Borg",
-                    "tokenType": "Token"
+                    "uuid": "d9d978eb-f43c-593f-9b11-d4e888868fe2"
                 }
             ]
         },
@@ -566,9 +560,7 @@
                     "faceAttribute": [
                         "0030) (Surge Foil"
                     ],
-                    "faceId": "30",
-                    "faceName": "Klingon Warrior",
-                    "tokenType": "Token"
+                    "uuid": "d4e03de8-e22d-5802-a856-016b0c46af3f"
                 }
             ]
         },
@@ -590,9 +582,7 @@
                     "faceAttribute": [
                         "0034) (Surge Foil"
                     ],
-                    "faceId": "34",
-                    "faceName": "Officer",
-                    "tokenType": "Token"
+                    "uuid": "e4f1cd49-c965-56ee-971e-8e3d953bd47f"
                 }
             ]
         },
@@ -614,9 +604,7 @@
                     "faceAttribute": [
                         "0031) (Surge Foil"
                     ],
-                    "faceId": "31",
-                    "faceName": "Officer",
-                    "tokenType": "Token"
+                    "uuid": "f741ee97-a808-5398-abdb-f31a0cbe6748"
                 }
             ]
         },
@@ -638,9 +626,7 @@
                     "faceAttribute": [
                         "0033) (Surge Foil"
                     ],
-                    "faceId": "33",
-                    "faceName": "Officer",
-                    "tokenType": "Token"
+                    "uuid": "bce7f734-1999-554d-b041-2c97ad768b05"
                 }
             ]
         },
@@ -662,9 +648,31 @@
                     "faceAttribute": [
                         "0035) (Surge Foil"
                     ],
-                    "faceId": "35",
-                    "faceName": "Officer",
-                    "tokenType": "Token"
+                    "uuid": "eb20ea8b-5262-5e26-af45-25b928df9863"
+                }
+            ]
+        }
+    ],
+    "1e25d735-e892-5b0c-9a99-0d138fd11be7": [
+        {
+            "identifiers": {
+                "tcgplayerProductId": "730111"
+            },
+            "purchaseUrls": {
+                "tcgplayer": "https://partner.tcgplayer.com/c/4948039/1780961/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F730111%3Fpage%3D1"
+            },
+            "tokenParts": [
+                {
+                    "faceAttribute": [
+                        "Non-Foil"
+                    ],
+                    "uuid": "e1175472-e486-53d1-824d-92686cf23374"
+                },
+                {
+                    "faceAttribute": [
+                        "0029) (Surge Foil"
+                    ],
+                    "uuid": "1e25d735-e892-5b0c-9a99-0d138fd11be7"
                 }
             ]
         }
@@ -1408,9 +1416,7 @@
                     "faceAttribute": [
                         "0032) (Surge Foil"
                     ],
-                    "faceId": "32",
-                    "faceName": "Officer",
-                    "tokenType": "Token"
+                    "uuid": "d26e29b8-8ce8-54af-9fe2-a5341d0aebc1"
                 }
             ]
         }
@@ -1587,6 +1593,30 @@
             ]
         }
     ],
+    "7fb128d0-4833-55db-8821-aa6e9fbdf470": [
+        {
+            "identifiers": {
+                "tcgplayerProductId": "730113"
+            },
+            "purchaseUrls": {
+                "tcgplayer": "https://partner.tcgplayer.com/c/4948039/1780961/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F730113%3Fpage%3D1"
+            },
+            "tokenParts": [
+                {
+                    "faceAttribute": [
+                        "Non-Foil"
+                    ],
+                    "uuid": "e1175472-e486-53d1-824d-92686cf23374"
+                },
+                {
+                    "faceAttribute": [
+                        "0028) (Surge Foil"
+                    ],
+                    "uuid": "7fb128d0-4833-55db-8821-aa6e9fbdf470"
+                }
+            ]
+        }
+    ],
     "8013888a-7ea1-50fa-b817-9d9ceeb10c95": [
         {
             "identifiers": {
@@ -1601,6 +1631,30 @@
                 },
                 {
                     "uuid": "b0d360da-e077-5c39-beda-e8fe902b81de"
+                }
+            ]
+        }
+    ],
+    "9af15def-8632-5e68-b9d4-f1d8188660a2": [
+        {
+            "identifiers": {
+                "tcgplayerProductId": "730109"
+            },
+            "purchaseUrls": {
+                "tcgplayer": "https://partner.tcgplayer.com/c/4948039/1780961/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F730109%3Fpage%3D1"
+            },
+            "tokenParts": [
+                {
+                    "faceAttribute": [
+                        "Non-Foil"
+                    ],
+                    "uuid": "e1175472-e486-53d1-824d-92686cf23374"
+                },
+                {
+                    "faceAttribute": [
+                        "Surge Foil"
+                    ],
+                    "uuid": "9af15def-8632-5e68-b9d4-f1d8188660a2"
                 }
             ]
         }
@@ -1709,6 +1763,30 @@
             ]
         }
     ],
+    "b1b5792e-87cf-5fe7-8abe-0170aa256ff0": [
+        {
+            "identifiers": {
+                "tcgplayerProductId": "730070"
+            },
+            "purchaseUrls": {
+                "tcgplayer": "https://partner.tcgplayer.com/c/4948039/1780961/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F730070%3Fpage%3D1"
+            },
+            "tokenParts": [
+                {
+                    "faceAttribute": [
+                        "Non-Foil"
+                    ],
+                    "uuid": "1d771f62-c668-5604-bce8-b98d3c981751"
+                },
+                {
+                    "faceAttribute": [
+                        "0037) (Surge Foil"
+                    ],
+                    "uuid": "b1b5792e-87cf-5fe7-8abe-0170aa256ff0"
+                }
+            ]
+        }
+    ],
     "b24a8479-39d2-580c-bc99-ea572ef1a00c": [
         {
             "identifiers": {
@@ -1761,6 +1839,30 @@
                         "Non-Foil"
                     ],
                     "uuid": "b24a8479-39d2-580c-bc99-ea572ef1a00c"
+                }
+            ]
+        }
+    ],
+    "bce7f734-1999-554d-b041-2c97ad768b05": [
+        {
+            "identifiers": {
+                "tcgplayerProductId": "730077"
+            },
+            "purchaseUrls": {
+                "tcgplayer": "https://partner.tcgplayer.com/c/4948039/1780961/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F730077%3Fpage%3D1"
+            },
+            "tokenParts": [
+                {
+                    "faceAttribute": [
+                        "Non-Foil"
+                    ],
+                    "uuid": "1d771f62-c668-5604-bce8-b98d3c981751"
+                },
+                {
+                    "faceAttribute": [
+                        "0033) (Surge Foil"
+                    ],
+                    "uuid": "bce7f734-1999-554d-b041-2c97ad768b05"
                 }
             ]
         }
@@ -1859,6 +1961,52 @@
             ]
         }
     ],
+    "d26e29b8-8ce8-54af-9fe2-a5341d0aebc1": [
+        {
+            "identifiers": {
+                "tcgplayerProductId": "730068"
+            },
+            "purchaseUrls": {
+                "tcgplayer": "https://partner.tcgplayer.com/c/4948039/1780961/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F730068%3Fpage%3D1"
+            },
+            "tokenParts": [
+                {
+                    "faceAttribute": [
+                        "Non-Foil"
+                    ],
+                    "uuid": "f1a4c23e-3433-5f96-bd82-ec2a3f1c81a1"
+                },
+                {
+                    "faceAttribute": [
+                        "0032) (Surge Foil"
+                    ],
+                    "uuid": "d26e29b8-8ce8-54af-9fe2-a5341d0aebc1"
+                }
+            ]
+        },
+        {
+            "identifiers": {
+                "tcgplayerProductId": "730112"
+            },
+            "purchaseUrls": {
+                "tcgplayer": "https://partner.tcgplayer.com/c/4948039/1780961/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F730112%3Fpage%3D1"
+            },
+            "tokenParts": [
+                {
+                    "faceAttribute": [
+                        "0026) (Non-Foil"
+                    ],
+                    "uuid": "5f1b35ce-e8e2-5182-b449-e45716826816"
+                },
+                {
+                    "faceAttribute": [
+                        "0032) (Surge Foil"
+                    ],
+                    "uuid": "d26e29b8-8ce8-54af-9fe2-a5341d0aebc1"
+                }
+            ]
+        }
+    ],
     "d4044cd7-dfdd-5581-be33-f1e4e31a9756": [
         {
             "identifiers": {
@@ -1873,6 +2021,30 @@
                 },
                 {
                     "uuid": "d4044cd7-dfdd-5581-be33-f1e4e31a9756"
+                }
+            ]
+        }
+    ],
+    "d4e03de8-e22d-5802-a856-016b0c46af3f": [
+        {
+            "identifiers": {
+                "tcgplayerProductId": "730072"
+            },
+            "purchaseUrls": {
+                "tcgplayer": "https://partner.tcgplayer.com/c/4948039/1780961/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F730072%3Fpage%3D1"
+            },
+            "tokenParts": [
+                {
+                    "faceAttribute": [
+                        "Non-Foil"
+                    ],
+                    "uuid": "1d771f62-c668-5604-bce8-b98d3c981751"
+                },
+                {
+                    "faceAttribute": [
+                        "0030) (Surge Foil"
+                    ],
+                    "uuid": "d4e03de8-e22d-5802-a856-016b0c46af3f"
                 }
             ]
         }
@@ -1929,6 +2101,30 @@
                 },
                 {
                     "uuid": "5f1b35ce-e8e2-5182-b449-e45716826816"
+                }
+            ]
+        }
+    ],
+    "d9d978eb-f43c-593f-9b11-d4e888868fe2": [
+        {
+            "identifiers": {
+                "tcgplayerProductId": "730071"
+            },
+            "purchaseUrls": {
+                "tcgplayer": "https://partner.tcgplayer.com/c/4948039/1780961/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F730071%3Fpage%3D1"
+            },
+            "tokenParts": [
+                {
+                    "faceAttribute": [
+                        "Non-Foil"
+                    ],
+                    "uuid": "1d771f62-c668-5604-bce8-b98d3c981751"
+                },
+                {
+                    "faceAttribute": [
+                        "0036) (Surge Foil"
+                    ],
+                    "uuid": "d9d978eb-f43c-593f-9b11-d4e888868fe2"
                 }
             ]
         }
@@ -2144,9 +2340,7 @@
                     "faceAttribute": [
                         "Surge Foil"
                     ],
-                    "faceId": "38",
-                    "faceName": "Clue",
-                    "tokenType": "Token"
+                    "uuid": "9af15def-8632-5e68-b9d4-f1d8188660a2"
                 }
             ]
         },
@@ -2190,9 +2384,7 @@
                     "faceAttribute": [
                         "0029) (Surge Foil"
                     ],
-                    "faceId": "29",
-                    "faceName": "Klingon Warrior",
-                    "tokenType": "Token"
+                    "uuid": "1e25d735-e892-5b0c-9a99-0d138fd11be7"
                 }
             ]
         },
@@ -2214,9 +2406,7 @@
                     "faceAttribute": [
                         "0028) (Surge Foil"
                     ],
-                    "faceId": "28",
-                    "faceName": "Klingon Warrior",
-                    "tokenType": "Token"
+                    "uuid": "7fb128d0-4833-55db-8821-aa6e9fbdf470"
                 }
             ]
         },
@@ -2238,9 +2428,7 @@
                     "faceAttribute": [
                         "Surge Foil"
                     ],
-                    "faceId": "39",
-                    "faceName": "Treasure",
-                    "tokenType": "Token"
+                    "uuid": "e55d547e-7685-5ede-8b7d-48fa2139ed8e"
                 }
             ]
         },
@@ -2275,6 +2463,100 @@
                 },
                 {
                     "uuid": "e3668138-b14f-5df9-830e-250484fa4b36"
+                }
+            ]
+        }
+    ],
+    "e4f1cd49-c965-56ee-971e-8e3d953bd47f": [
+        {
+            "identifiers": {
+                "tcgplayerProductId": "730075"
+            },
+            "purchaseUrls": {
+                "tcgplayer": "https://partner.tcgplayer.com/c/4948039/1780961/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F730075%3Fpage%3D1"
+            },
+            "tokenParts": [
+                {
+                    "faceAttribute": [
+                        "Non-Foil"
+                    ],
+                    "uuid": "1d771f62-c668-5604-bce8-b98d3c981751"
+                },
+                {
+                    "faceAttribute": [
+                        "0034) (Surge Foil"
+                    ],
+                    "uuid": "e4f1cd49-c965-56ee-971e-8e3d953bd47f"
+                }
+            ]
+        }
+    ],
+    "e55d547e-7685-5ede-8b7d-48fa2139ed8e": [
+        {
+            "identifiers": {
+                "tcgplayerProductId": "730114"
+            },
+            "purchaseUrls": {
+                "tcgplayer": "https://partner.tcgplayer.com/c/4948039/1780961/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F730114%3Fpage%3D1"
+            },
+            "tokenParts": [
+                {
+                    "faceAttribute": [
+                        "Non-Foil"
+                    ],
+                    "uuid": "e1175472-e486-53d1-824d-92686cf23374"
+                },
+                {
+                    "faceAttribute": [
+                        "Surge Foil"
+                    ],
+                    "uuid": "e55d547e-7685-5ede-8b7d-48fa2139ed8e"
+                }
+            ]
+        },
+        {
+            "identifiers": {
+                "tcgplayerProductId": "730115"
+            },
+            "purchaseUrls": {
+                "tcgplayer": "https://partner.tcgplayer.com/c/4948039/1780961/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F730115%3Fpage%3D1"
+            },
+            "tokenParts": [
+                {
+                    "faceAttribute": [
+                        "0039) (Surge Foil"
+                    ],
+                    "uuid": "e55d547e-7685-5ede-8b7d-48fa2139ed8e"
+                },
+                {
+                    "faceAttribute": [
+                        "0009) (Non-Foil"
+                    ],
+                    "uuid": "0de3a88f-4c37-5180-a488-8e5624da8650"
+                }
+            ]
+        }
+    ],
+    "eb20ea8b-5262-5e26-af45-25b928df9863": [
+        {
+            "identifiers": {
+                "tcgplayerProductId": "730079"
+            },
+            "purchaseUrls": {
+                "tcgplayer": "https://partner.tcgplayer.com/c/4948039/1780961/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F730079%3Fpage%3D1"
+            },
+            "tokenParts": [
+                {
+                    "faceAttribute": [
+                        "Non-Foil"
+                    ],
+                    "uuid": "1d771f62-c668-5604-bce8-b98d3c981751"
+                },
+                {
+                    "faceAttribute": [
+                        "0035) (Surge Foil"
+                    ],
+                    "uuid": "eb20ea8b-5262-5e26-af45-25b928df9863"
                 }
             ]
         }
@@ -2330,9 +2612,7 @@
                     "faceAttribute": [
                         "0032) (Surge Foil"
                     ],
-                    "faceId": "32",
-                    "faceName": "Officer",
-                    "tokenType": "Token"
+                    "uuid": "d26e29b8-8ce8-54af-9fe2-a5341d0aebc1"
                 }
             ]
         }
@@ -2367,6 +2647,30 @@
                 },
                 {
                     "uuid": "117d0376-d040-52e7-a74d-fee6df1fe1d8"
+                }
+            ]
+        }
+    ],
+    "f741ee97-a808-5398-abdb-f31a0cbe6748": [
+        {
+            "identifiers": {
+                "tcgplayerProductId": "730076"
+            },
+            "purchaseUrls": {
+                "tcgplayer": "https://partner.tcgplayer.com/c/4948039/1780961/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F730076%3Fpage%3D1"
+            },
+            "tokenParts": [
+                {
+                    "faceAttribute": [
+                        "Non-Foil"
+                    ],
+                    "uuid": "1d771f62-c668-5604-bce8-b98d3c981751"
+                },
+                {
+                    "faceAttribute": [
+                        "0031) (Surge Foil"
+                    ],
+                    "uuid": "f741ee97-a808-5398-abdb-f31a0cbe6748"
                 }
             ]
         }
