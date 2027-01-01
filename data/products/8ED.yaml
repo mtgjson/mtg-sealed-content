@@ -26,8 +26,9 @@ products:
       scgId: SLD-MTG-BBX-8ED-EN
       tcgplayerProductId: '27259'
     contents:
-      other:
-      - name: 1 random oversized Eighth Edition box topper (33 possible cards)
+      pack:
+      - code: box-topper
+        set: 8ed
       sealed:
       - count: 36
         name: Eighth Edition Booster Pack
